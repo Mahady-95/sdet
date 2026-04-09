@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Playwright / Test artifacts
+test-results/
+playwright-report/
+
+# OS files
+.DS_Store
+Thumbs.db
